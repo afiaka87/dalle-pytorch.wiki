@@ -8,18 +8,18 @@
 
 ## Installation
 
-https://github.com/afiaka87/perugia/wiki/Installation
+https://github.com/lucidrains/DALLE-pytorch/wiki/Installation
 
 ## Training From Scratch
 - [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1dWvA54k4fH8zAmiix3VXbg95uEIMfqQM?usp=sharing) Train in Colab
-- https://github.com/afiaka87/perugia/wiki/Train-with-your-Own-Dataset
+- https://github.com/lucidrains/DALLE-pytorch/wiki/Train-with-your-Own-Dataset
 
 ## Generate images from text
 (WIP)
 
 ## VRAM Optimizations:
-https://github.com/afiaka87/perugia/wiki/Memory-Speed-Optimizations
+https://github.com/lucidrains/DALLE-pytorch/wiki/Memory-Speed-Optimizations
 
 ## Citations
 
-https://github.com/afiaka87/perugia/wiki/Citations
+https://github.com/lucidrains/DALLE-pytorch/wiki/Citations
